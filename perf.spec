@@ -16,7 +16,7 @@
 %endif
 
 Name:           perf
-Version:        6.9.0
+Version:        6.12.0
 Release:        %autorelease
 Summary:        Performance monitoring for the Linux kernel
 
